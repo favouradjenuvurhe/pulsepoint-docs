@@ -1,28 +1,28 @@
-# ðŸ“¡ PulsePoint API Documentation
+# Pulsepoint API Documentation
 
 [![API Status](https://img.shields.io/badge/status-active-success.svg)](https://yourdomain.com/api)
 [![Version](https://img.shields.io/badge/version-1.0-blue.svg)](https://yourdomain.com)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-Welcome to the **PulsePoint API** documentation.  
+**PulsePoint API** documentation.  
 This API enables you to integrate **Data, Airtime, Cable TV, and Electricity Bill** services into your apps and platforms.
 
 ---
 
 ## ðŸ“‘ Table of Contents
-- [ðŸ”‘ Authentication](#-authentication)  
-- [ðŸŒ Base URL](#-base-url)  
-- [ðŸš€ Endpoints](#-endpoints)  
-  - [1ï¸âƒ£ Buy Data](#1ï¸âƒ£-buy-data)  
-  - [2ï¸âƒ£ Buy Airtime](#2ï¸âƒ£-buy-airtime)  
-  - [3ï¸âƒ£ Cable TV Subscription](#3ï¸âƒ£-cable-tv-subscription)  
-  - [4ï¸âƒ£ Electricity Bill Payment](#4ï¸âƒ£-electricity-bill-payment)  
-- [âœ… Notes](#-notes)  
-- [ðŸ‘¨â€ðŸ’» Developer](#-developer)  
+- [ Authentication](#-authentication)  
+- [Base URL](#-base-url)  
+- [Endpoints](#-endpoints)  
+  - [Buy Data](#-buy-data)  
+  - [Buy Airtime](#-buy-airtime)  
+  - [Cable TV Subscription](#-cable-tv-subscription)  
+  - [Electricity Bill Payment](#-electricity-bill-payment)  
+- [Notes](#-notes)  
+- [Developer](#-developer)  
 
 ---
 
-## ðŸ”‘ Authentication
+## Authentication
 All requests require an **Authorization Bearer Token** in the header:
 
 ```http
@@ -33,16 +33,16 @@ Replace `YOUR_API_KEY` with the token provided in your dashboard.
 
 ---
 
-## ðŸŒ Base URL
+## Base URL
 ```
 https://yourdomain.com/api/
 ```
 
 ---
 
-## ðŸš€ Endpoints
+## Endpoints
 
-### 1ï¸âƒ£ Buy Data
+### Buy Data
 
 **Endpoint:**  
 ```
@@ -80,7 +80,7 @@ curl -X POST https://yourdomain.com/api/data -H "Authorization: Bearer b2g7x1f2d
 
 ---
 
-### 2ï¸âƒ£ Buy Airtime
+### Buy Airtime
 
 **Endpoint:**  
 ```
@@ -100,7 +100,7 @@ curl -X POST https://yourdomain.com/api/airtime -H "Authorization: Bearer b2g7x1
 
 ---
 
-### 3ï¸âƒ£ Cable TV Subscription
+### Cable TV Subscription
 
 **Endpoint:**  
 ```
@@ -129,7 +129,7 @@ curl -X POST https://yourdomain.com/api/cable -H "Authorization: Bearer b2g7x1f2
 
 ---
 
-### 4ï¸âƒ£ Electricity Bill Payment
+### Electricity Bill Payment
 
 **Endpoint:**  
 ```
@@ -150,19 +150,19 @@ curl -X POST https://yourdomain.com/api/bill -H "Authorization: Bearer YOUR_USER
 
 ---
 
-## âœ… Notes
+## Notes
 - Replace all placeholders with actual values (`network`, `planID`, `mobile_number`, `iuc`, `meter_number`).  
 - All requests **must** include the `Authorization` header.  
 - Responses always include `success`, `status`, and `message`.  
 
 ---
 
-## ðŸ‘¨â€ðŸ’» Developer
+## Developer
 **Favour Adjenuvurhe**  
 Passionate developer building **seamless API integrations** and **digital solutions**.  
 
-ðŸ”— [Portfolio](https://yourdomain.com) | [GitHub](https://github.com/favouradjenuvurhe)  
+— [GitHub](https://github.com/favouradjenuvurhe)  
 
 ---
 
-> Â© PulsePoint API â€“ Seamless VTU & Bill Payment Integration ðŸš€
+> ©Pulsepoint API“ Seamless VTU & Bill Payment Integration 
