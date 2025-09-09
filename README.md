@@ -9,7 +9,7 @@ This API enables you to integrate **Data, Airtime, Cable TV, and Electricity Bil
 
 ---
 
-## ðŸ“‘ Table of Contents
+## Table of Contents
 - [ Authentication](#-authentication)  
 - [Base URL](#-base-url)  
 - [Endpoints](#-endpoints)  
